@@ -1,0 +1,14 @@
+{
+  "name": "cat-in-cup-widget",
+  "version": "1.0.0",
+  "description": "Desktop Pet Widget for CatInCup",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "electron": "^28.0.0"
+  }
+}
